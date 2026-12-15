@@ -10,7 +10,7 @@ Loads config and hosts for gh CLI in Rust.
 
 ```toml
 [dependencies]
-gh-config = "0.6.0"
+gh-config = "0.6.1"
 ```
 
 ## Usage
